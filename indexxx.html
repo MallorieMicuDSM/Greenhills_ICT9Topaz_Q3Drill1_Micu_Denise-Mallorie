@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <title>Q3 Drill 1</title>
+<style>
+    
+    body{
+        justify-content: center;
+        background-image: url(pinkmathbackground.jpg);
+        background-repeat: no-repeat; 
+        background-attachment: fixed; 
+        background-size: cover;
+    }
+</style>
+</head>
+<body>
+    <div style="text-align: center; font-size: 25px; font-family:'Trebuchet MS', sans-serif; margin: 50px;">
+<h1 style="background-color:rgb(255, 198, 226);">Basic Calculator</h1>
+<form>
+    <input type="number" id="num1" placeholder="Enter the first number"><br>
+    <input type="number" id="num2" placeholder="Enter the second number"><br>
+        <input type="button" onclick="add()" style="color: hotpink;"  value="Add">
+        <input type="button" onclick="subtract()" style="color: rgb(131, 221, 46);" value="Subtract">
+        <input type="button" onclick="multiply()" style="color: rgb(105, 133, 255);" value="Multiply">
+        <input type="button" onclick="divide()" style="color: rgb(155, 105, 255);" value="Divide">
+</form>
+    </div>
+<div id="output"></div>
+    <script src="drill1.js"></script>
+</body>
+</html>
